@@ -59,7 +59,7 @@ function drawCal(){
 }
 function move(n){month.setMonth(month.getMonth()+n);drawCal();document.querySelector(`[aria-label="${n<0?"Previous":"Next"} month"]`).focus()}
 // Paste your Apps Script web app URL between the quotes
-const API="";
+const API="https://script.google.com/macros/s/AKfycbx_XRKadkNBWqqmoLamIlyUnPU47CpilQjv7oyhvSXVGKNvw1Ki7KKcTbOrZn60dx3fCA/exec";
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const upcoming=()=>events.filter(e=>!/^\d{4}-/.test(e[0])||e[0]>=new Date().toLocaleDateString("en-CA")).sort();
 async function load(){
